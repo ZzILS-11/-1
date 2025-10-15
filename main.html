@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TransLogistics — Транспорт и логистика</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1>TransLogistics</h1>
+        <nav>
+            <a href="#services">Услуги</a>
+            <a href="#reviews">Отзывы</a>
+            <a href="#form">Заявка</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="services">
+            <h2>Наши услуги</h2>
+            <div class="cards">
+                <div class="card">
+                    <img src="https://perevoz-gruza.com/images/dlya%20textov/1580983756-40-t-vazhnaya-informaciya-.jpg" alt="Грузоперевозки">
+                    <h3>Международные перевозки</h3>
+                    <p>Доставка грузов по всему СНГ и Европе в кратчайшие сроки.</p>
+                </div>
+                <div class="card">
+                    <img src="https://mmamos.ru/wp-content/themes/yootheme/cache/3e/transportation-and-logistics-of-container-3ecb3bb7.jpeg" alt="Логистика">
+                    <h3>Логистическое планирование</h3>
+                    <p>Мы оптимизируем маршруты и минимизируем затраты на транспортировку.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews">
+            <h2>Отзывы клиентов</h2>
+            <div class="reviews">
+                <div class="review">
+                    <img src="https://icdn.lenta.ru/images/2016/10/10/20/20161010204356867/pic_9d8d5f82509c3d6e368d583a03b803f7.jpg" alt="Клиент 1">
+                    <p>“Отличный сервис, доставка вовремя!” — <b>Адольф Гитлер</b></p>
+                </div>
+                <div class="review">
+                    <img src="https://finance-group.az/wp-content/uploads/2021/04/happy-customer-buying-new-car-dealership.jpg" alt="Клиент">
+                    <p>“TransLogistics помогли нам наладить поставки в Европу. Рекомендуем!” — <b>Какой-то тип</b></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="form">
+            <h2>Оставьте заявку</h2>
+            <form id="orderForm">
+                <label>Имя: <input type="text" id="name"></label>
+                <label>Email: <input type="email" id="email"></label>
+                <label>Сообщение: <textarea id="message"></textarea></label>
+                <button type="submit">Отправить</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Тарифы и маршруты</h2>
+            <table border="1">
+                <tr>
+                    <th rowspan="2">Маршрут</th>
+                    <th colspan="2">Стоимость (₸)</th>
+                </tr>
+                <tr>
+                    <th>до 10 т</th>
+                    <th>свыше 10 т</th>
+                </tr>
+                <tr>
+                    <td>Алматы — Астана</td>
+                    <td>250 000</td>
+                    <td>400 000</td>
+                </tr>
+                <tr>
+                    <td>Алматы — Шымкент</td>
+                    <td>180 000</td>
+                    <td>320 000</td>
+                </tr>
+            </table>
+        </section>
+    </main>
+
+    <footer id="contacts">
+        <p>Контактная информация:</p>
+        <p>Email: TransLogistics@gmail.com | Тел: +7 (777) 777 77 77</p>
+    </footer>
+</body>
+
+</html>
